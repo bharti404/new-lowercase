@@ -8,6 +8,8 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+
+    padding-top: 90px;  
   
 
   }
@@ -143,4 +145,62 @@
       font-size: 32px;
     }
   }
+
+
+  /* ---------- Tablet ---------- */
+@media (max-width: 1024px) {
+  .groupbookings_content_cont {
+    width: 80%;
+  }
+
+  .groupbookings_content_cont_left_head {
+    font-size: 36px;
+    padding-right: 0;
+  }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 768px) {
+  .groupbookings_content_cont {
+    width: 100%;
+    padding: 0 16px;
+    gap: 30px;
+  }
+
+  .groupbookings_content_cont_left,
+  .groupbookings_content_cont_right {
+    width: 100%;
+  }
+
+  .groupbookings_content_cont_left_head {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  .groupbookings_content_cont_left_para {
+    font-size: 13px;
+  }
+
+  .bwForm {
+    max-width: 100%;
+  }
+
+  .bwForm input,
+  .bwForm textarea {
+    font-size: 16px; /* better mobile typing */
+  }
+
+  .bwForm button {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
+
+/* ---------- Small Phones ---------- */
+@media (max-width: 480px) {
+  .groupbookings_content_cont_left_head {
+    font-size: 24px;
+  }
+}
+
   

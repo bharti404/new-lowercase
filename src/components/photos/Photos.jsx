@@ -17,7 +17,7 @@ import Navbartoplogo from "../navbar/Navbartoplogo";
 
 const Photos = () => {
   return (
-    <div>
+    <div className="me">
       <Navbartoplogo />
       <div className="gallery-heading">PHOTOS</div>
       <div className="gallery-banner">

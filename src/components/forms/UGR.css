@@ -1,4 +1,4 @@
-.ugrWrapper {
+ .ugrWrapper {
     background: #000;
     min-height: 100vh;
     display: grid;
@@ -54,4 +54,6 @@
     color: #fff;
     border: 1px solid #fff;
   }
+   
+
   

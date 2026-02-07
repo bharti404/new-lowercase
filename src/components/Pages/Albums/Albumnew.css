@@ -1,4 +1,6 @@
 /* Container */
+
+
 .beAlbumnew_container {
     background: #000;
     min-height: 100vh;
@@ -7,6 +9,7 @@
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
     margin-top: 10px;
+    overflow-x: hidden;
   }
   
 
@@ -240,3 +243,146 @@ text-align: center;
 
 
   }
+
+
+  /* bharti */
+
+  /* ---------- Tablet ---------- */
+@media (max-width: 1024px) {
+
+  .new_albums_head_plus_serch_box_cont {
+    margin-top: 130px;
+    padding: 0 20px;
+  }
+
+  .albumphotopage_heading {
+    font-size: 30px;
+  }
+
+  .album_page_new_top_txt {
+    font-size: 20px;
+  }
+
+  .album_search_box {
+    width: 90%;
+    height: 50px;
+  }
+
+  .beAlbumnew_container {
+    padding: 30px 20px;
+    gap: 20px;
+  }
+
+  .beAlbumnew_title {
+    font-size: 16px;
+  }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 768px) {
+
+  .new_albums_head_plus_serch_box_cont {
+    margin-top: 120px;
+  }
+
+  .albumphotopage_heading {
+    font-size: 26px;
+    margin-bottom: 10px;
+  }
+
+  .album_page_new_top_txt {
+    font-size: 18px;
+  }
+
+  .album_search_wrapper {
+    margin: 25px 0;
+  }
+
+  .album_search_box {
+    width: 95%;
+    height: 48px;
+  }
+
+  .search_icon {
+    font-size: 18px;
+    padding: 12px;
+  }
+
+  .album_search_input {
+    font-size: 16px;
+  }
+
+  .beAlbumnew_container {
+    padding: 20px 12px;
+    gap: 16px;
+  }
+
+  .beAlbumnew_overlay {
+    opacity: 1; /* 👈 overlay always visible on mobile (no hover) */
+    background: linear-gradient(to top, rgba(0,0,0,0.85), rgba(0,0,0,0.2));
+    justify-content: flex-end;
+    padding-bottom: 12px;
+  }
+
+  .beAlbumnew_title {
+    font-size: 16px;
+  }
+
+  .beAlbumnew_date,
+  .beAlbumnew_venue {
+    font-size: 12px;
+  }
+}
+
+/* ---------- Small Phones ---------- */
+@media (max-width: 480px) {
+
+  .albumphotopage_heading {
+    font-size: 22px;
+  }
+
+  .album_page_new_top_txt {
+    font-size: 16px;
+  }
+
+  .album_search_box {
+    height: 44px;
+  }
+
+  .search_icon {
+    padding: 10px;
+  }
+
+  .album_search_input {
+    font-size: 15px;
+  }
+
+  .beAlbumnew_container {
+    padding: 16px 10px;
+    gap: 12px;
+  }
+
+  .beAlbumnew_title {
+    font-size: 15px;
+  }
+
+  .beAlbumnew_tags span {
+    font-size: 9px;
+    padding: 2px 5px;
+  }
+}
+
+/* ---------- Ultra Wide Screens ---------- */
+@media (min-width: 1600px) {
+  .beAlbumnew_container {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .albumphotopage_heading {
+    font-size: 42px;
+  }
+
+  .album_page_new_top_txt {
+    font-size: 28px;
+  }
+}
