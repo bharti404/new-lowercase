@@ -32,7 +32,7 @@ const ContactUs = () => {
   const submit = async (e) => {
     e.preventDefault();
 
-    // Validation
+   
     if (!formData.name || !formData.email || !formData.phone) {
       alert("Please fill all required fields");
       return;
@@ -55,7 +55,7 @@ const ContactUs = () => {
 
       alert("Message sent successfully!");
 
-      // Reset
+   
       setFormData({
         name: "",
         phone: "",

@@ -32,6 +32,7 @@ import ArtistPage from "./components/Pages/Artists/ArtistPage";
 import Albumnew from "./components/Pages/Albums/Albumnew";
 import Albumphotos from "./components/Pages/Albums/Albumphotos";
 import AllArtists from "./components/Pages/Artists/AllArtists";
+import JobApply from "./components/forms/JobApply";
 
 function App() {
   return (
@@ -39,6 +40,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Homepage />} />
         <Route path="/contact" element={<ContactUs />} />
+        <Route path="/apply/:jobSlug" element={<JobApply/>} />
         <Route path="/group-bookings" element={<GroupBookings />} />
 
         <Route path="/birthdays" element={<Birthdays />} />
