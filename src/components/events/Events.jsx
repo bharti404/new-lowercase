@@ -5,6 +5,7 @@ import Footer from "../footer/Footer";
 
 import Prefooter from "../footer/Prefooter";
 import Navbartoplogo from "../navbar/Navbartoplogo";
+import Lowercaseticketwidget from "../LowercaseTicket/Lowercaseticketwidget";
 
 const Events = () => {
   const widgetContainerRef = useRef(null);
@@ -50,6 +51,8 @@ const Events = () => {
 
         <div className="events_page_widget_container">
           <div className="fatsoma_tkt_wgt_main" ref={widgetContainerRef}></div>
+          {/* <Lowercaseticketwidget/> */}
+          
         </div>
         {/* <iframe src="https://widgets.fatsoma.com/widgets/scripts/events.js'" frameborder="0" title="events-widget"></iframe> */}
 

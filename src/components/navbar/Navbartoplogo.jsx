@@ -70,8 +70,23 @@ const Navbartoplogo = () => {
         </div>
 
         <div className={`navbar-bar_wtl ${menuOpen ? "active" : ""}`}>
-          <Link to="/" className="navbar-items" onClick={() => setMenuOpen(false)}>HOME</Link>
-          <Link to="/events" className="navbar-items" onClick={() => setMenuOpen(false)}>EVENTS</Link>
+          {/* <Link to="/" className="navbar-items" onClick={() => setMenuOpen(false)}>HOME</Link> */}
+          <Link
+            to="/"
+            className="navbar-items"
+            onClick={(e) => {
+              e.preventDefault();      // stop React Router navigation
+              setMenuOpen(false);      // your existing logic
+              window.location.href = "/"; // force real page reload
+            }}
+          >
+            HOME
+          </Link>
+          <Link to="/events" className="navbar-items"  onClick={(e) => {
+    e.preventDefault();     
+    setMenuOpen(false);      
+    window.location.href = "/events"; 
+  }}>EVENTS</Link>
           <Link to="/albums" className="navbar-items" onClick={() => setMenuOpen(false)}>ALBUMS</Link>
           <Link to="/artists" className="navbar-items" onClick={() => setMenuOpen(false)}>ARTISTS</Link>
         </div>

@@ -1,31 +1,71 @@
 import React, { useEffect, useRef } from 'react';
 import { Typewriter } from 'react-simple-typewriter';
 import './Lowercaseticketwidget.css';
+import { useLocation } from 'react-router-dom';
 
 const FatsomaWidget = () => {
   const widgetContainerRef = useRef(null);
+  const location = useLocation();
 
   useEffect(() => {
-    // Copy the ref's current value to a local variable
-    const container = widgetContainerRef.current;
-  
-    if (container) {
-      const script = document.createElement('script');
-      script.src = 'https://widgets.fatsoma.com/widgets/scripts/events.js';
-      script.async = true;
-      script.dataset.reference = 'b604fd9d-8c9d-456c-8e09-ebccb95cb010';
-  
-      container.appendChild(script);
-      
-    }
-  
-    // Cleanup function
-    return () => {
-      if (container) {
-        container.innerHTML = ''; // Clear content
-      }
-    };
+    console.log("FatsomaWidget mounted");
+    return () => console.log("FatsomaWidget unmounted");
   }, []);
+  
+useEffect(() => {
+  const container = widgetContainerRef.current;
+  if (!container) return;
+
+  // Fully reset the container
+  container.innerHTML = '';
+
+  // Remove old script if it exists
+  const oldScript = document.querySelector(
+    'script[src="https://widgets.fatsoma.com/widgets/scripts/events.js"]'
+  );
+
+  if (oldScript) {
+    oldScript.remove();
+  }
+
+  // Create fresh script
+  const script = document.createElement('script');
+  script.src = 'https://widgets.fatsoma.com/widgets/scripts/events.js';
+  script.async = true;
+  script.dataset.reference = 'b604fd9d-8c9d-456c-8e09-ebccb95cb010';
+
+  container.appendChild(script);
+
+}, [location.pathname]);
+
+
+
+
+
+
+
+
+  // useEffect(() => {
+   
+  //   const container = widgetContainerRef.current;
+  
+  //   if (container) {
+  //     const script = document.createElement('script');
+  //     script.src = 'https://widgets.fatsoma.com/widgets/scripts/events.js';
+  //     script.async = true;
+  //     script.dataset.reference = 'b604fd9d-8c9d-456c-8e09-ebccb95cb010';
+  
+  //     container.appendChild(script);
+      
+  //   }
+  
+   
+  //   return () => {
+  //     if (container) {
+  //       container.innerHTML = ''; 
+  //     }
+  //   };
+  // }, []);
   
 
   // Define handleDone and handleType functions
@@ -60,9 +100,12 @@ const FatsomaWidget = () => {
           />
         </div>
       </div>
+       
 
       {/* Fatsoma widget container */}
       <div className='fatsoma_tkt_wgt_main' ref={widgetContainerRef}></div>
+
+      
     </div>
   );
 };

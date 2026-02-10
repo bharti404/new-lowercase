@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
+import { useLocation } from "react-router-dom";
 import "./Homepage.css";
 import Navbar from "../navbar/Navbar";
 import Footer from "../footer/Footer";
@@ -18,6 +19,7 @@ import { Typewriter } from "react-simple-typewriter";
 
 import ShinyText from "../motionelements/Shinytextcomp";
 
+
 // import TrueFocus from "../motionelements/Truefocus";
 
 const Homepage = () => {
@@ -27,6 +29,7 @@ const Homepage = () => {
 
 
   const [showtexttwo, setShowtexttwo] = useState(false);
+  
 
 
 
